@@ -1,0 +1,227 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/background"
+        >
+
+        <!-- CAJA 1: SELECTOR DE DADOS -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            android:layout_marginBottom="20dp"
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:background="@color/caja_1"
+                >
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Selector de dados"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/textoBlanco" />
+
+                <com.google.android.material.chip.ChipGroup
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:singleSelection="false"
+                    app:chipSpacingHorizontal="12dp"
+                    app:chipSpacingVertical="0dp">
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipD4"
+                        android:text="Dado D4"
+                        android:layout_width="155dp"
+                        android:layout_height="wrap_content"
+                        app:chipIcon="@drawable/dice_4"
+                        app:chipIconTint="@color/caja_1"
+                        app:chipIconVisible="true"
+                        android:checkable="true"
+                        android:textColor="@color/caja_1"
+                        app:chipBackgroundColor="@color/background"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipD6"
+                        android:text="Dado D6"
+                        android:layout_width="155dp"
+                        android:layout_height="wrap_content"
+                        app:chipIcon="@drawable/dice_6"
+                        app:chipIconTint="@color/caja_1"
+                        app:chipIconVisible="true"
+                        android:checkable="true"
+                        android:textColor="@color/caja_1"
+                        app:chipBackgroundColor="@color/background"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipD8"
+                        android:text="Dado D8"
+                        android:layout_width="155dp"
+                        android:layout_height="wrap_content"
+                        app:chipIcon="@drawable/dice_8"
+                        app:chipIconTint="@color/caja_1"
+                        app:chipIconVisible="true"
+                        android:checkable="true"
+                        android:textColor="@color/caja_1"
+                        app:chipBackgroundColor="@color/background"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chipD20"
+                        android:text="Dado D20"
+                        android:layout_width="155dp"
+                        android:layout_height="wrap_content"
+                        app:chipIcon="@drawable/dice_20"
+                        app:chipIconTint="@color/caja_1"
+                        app:chipIconVisible="true"
+                        android:checkable="true"
+                        android:textColor="@color/caja_1"
+                        app:chipBackgroundColor="@color/background"/>
+                </com.google.android.material.chip.ChipGroup>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- CAJA 2: MODIFICADOR NEGATIVO Y POSITIVO -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            android:layout_marginBottom="20dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:background="@color/caja_1"
+                >
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Modificador negativo"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/textoBlanco" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="10dp">
+
+                    <com.google.android.material.switchmaterial.SwitchMaterial
+                        android:id="@+id/switchMin"
+                        android:text="Valor mínimo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:useMaterialThemeColors="true"
+                        android:textColor="@color/textoBlanco"
+                        />
+
+                    <com.google.android.material.switchmaterial.SwitchMaterial
+                        android:id="@+id/switchMax"
+                        android:text="Valor máximo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="20dp"
+                        app:useMaterialThemeColors="true"
+                        android:textColor="@color/textoBlanco"
+                        />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="8dp">
+
+                    <ImageView
+                        android:layout_width="15dp"
+                        android:layout_height="15dp"
+                        android:src="@drawable/interrogacion"
+                        android:layout_marginEnd="5dp"
+                        android:layout_marginTop="0dp"/>
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Si está activado, la tirada devolverá siempre el valor mínimo o máximo posible del dado."
+                        android:textSize="12sp"
+                        android:textColor="@color/textoBlanco"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- BOTÓN -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLanzar"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Tirar"
+            android:textStyle="bold"
+            android:textColor="@color/textoBlanco"
+            app:cornerRadius="16dp"
+            app:backgroundTint="@color/naranja"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- RESULTADO -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardResultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            android:visibility="visible"
+            android:backgroundTint="@color/caja_1"
+            >
+
+            <LinearLayout
+                android:id="@+id/resultadosContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:background="@color/caja_1"
+                >
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Resultado"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/textoBlanco"/>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/txtResultado"
+                android:text=""
+                android:textSize="56sp"
+                android:textStyle="bold"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp"
+                android:textColor="@color/textoBlanco"/>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>

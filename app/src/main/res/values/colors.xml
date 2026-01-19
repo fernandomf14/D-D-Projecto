@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===================== -->
+    <!-- COLORES MODO CLARO -->
+    <!-- ===================== -->
+    <!-- Fondos -->
+    <color name="gris_claro">#F5F5F5</color> <!-- algun borde de caja -->
+
+    <!-- Highlights / elementos seleccionados -->
+    <color name="naranja">#FF9800</color> <!-- botones y chips activos -->
+    <color name="naranja_claro">#FFB74D</color> <!-- hover o seleccionados suaves -->
+
+    <color name="caja_1">#FF7043</color> <!-- naranja vibrante -->
+
+
+    <color name="textoBlanco">#FFFFFF</color> <!-- textos en blanco -->
+    <color name="background">#FFFFFF</color> <!-- background en blanco -->
+
+    <!--Grafico-->
+    <color name="barra_1">#FF9800</color> <!-- naranja para barra1 -->
+    <color name="barra_2">#FFFFFF</color> <!-- blanco barra2 -->
+    <color name="barra_3">#C0392B</color> <!-- Circulo parte negra-->
+    <color name="barra_4">#121212</color> <!-- Circulo parte blanca-->
+
+
+    <color name="switch_thumb_on">#FF9800</color>     <!-- naranja que contraste con fondo oscuro -->
+    <color name="switch_thumb_off">#555555</color>    <!-- gris que contraste con fondo oscuro -->
+    <color name="switch_track_on">#FF9800</color>     <!-- igual que thumb ON -->
+    <color name="switch_track_off">#777777</color>
+
+    <color name="chip_icon_text_night">#B0B0B0</color> <!-- gris visible en negro -->
+</resources>

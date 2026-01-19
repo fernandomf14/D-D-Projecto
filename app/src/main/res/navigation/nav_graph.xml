@@ -1,0 +1,31 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.dicerollerdd.HomeFragment"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/tirarFragment"
+        android:name="com.example.dicerollerdd.TirarFragment"
+        tools:layout="@layout/fragment_tirar" />
+
+    <fragment
+        android:id="@+id/historicoFragment"
+        android:name="com.example.dicerollerdd.historicoFragment"
+        tools:layout="@layout/fragment_historico" />
+
+    <fragment
+        android:id="@+id/estadisticaFragment2"
+        android:name="com.example.dicerollerdd.EstadisticaFragment"
+        tools:layout="@layout/fragment_estadistica" />
+
+    <fragment
+        android:id="@+id/configuracionFragment"
+        android:name="com.example.dicerollerdd.ConfiguracionFragment"
+        tools:layout="@layout/fragment_configuracion" />
+</navigation>
